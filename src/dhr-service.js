@@ -45,7 +45,7 @@ async function gerarPixDHR({ valor, nome, email, telefone, documento, referencia
     },
     items: [
       {
-        title: `Pagamento PIX - ${referencia}`,
+        title: `Pagamento PIX`,
         unitPrice: valor,
         quantity: 1,
         tangible: false
